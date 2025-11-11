@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /* .cl{
+      width: 300px;
+      height: 300px;
+      background-color: red;
+      border-radius: 20px;
+      animation-name: demo;
+      animation-delay: 2s;
+      animation-duration: 5s;
+      animation-direction: alternate;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: 3;
+    }
+    @keyframes demo {
+      0%{
+        background-color: aqua;
+      }
+      10%{
+        transform: translate(100px,100px);
+      }
+      20%{
+        transform: scale(3);
+      }
+      30%{
+        background-color: rebeccapurple;
+      }
+      40%{
+        transform: rotate(360deg);
+      }
+      50%{
+        transform: skewX(60deg);
+      }
+      60%{
+        background-color: black;
+      }
+      70%{
+        background-color: blueviolet;
+      }
+      80%{
+        transform: translate(200px,100px);
+      }
+      90%{
+        background-color: cadetblue;
+      }
+      100%{
+        transform: rotate(180deg);
+      }
+    } */
+    #one{grid-area: item1; width: 100%; height: auto; background-color: aqua;}
+    #two{grid-area: item2; width: 100%; height: auto; background-color: rgb(255, 0, 170);}
+    #three{grid-area: item3; width: 100%; height: auto; background-color: rgb(255, 72, 0);}
+    #four{grid-area: item4; width: 100%; height: auto; background-color: rgb(0, 60, 255);}
+    #five{grid-area: item5; width: 100%; height: auto; background-color: rgb(166, 255, 0);}
+
+
+    .dd{
+      display: grid;
+      gap: 20px;
+      width: 100%;
+      height: 400px;
+      grid-template-areas: 
+      "item1 item2 item2"
+      "item1 item3 item4"
+      "item5 item5 item5";
+    }
+
+    @media (min-width:300px) and (max-width:500px){
+      .dd{
+        display: grid;
+        gap: 10px;
+        width: 100%;
+        height: 400px;
+        grid-template-areas: "item1 item1 item2"
+        "item3 item3 item2"
+        "item4 item5 item5";
+      }
+    }
+
+    @media (min-width:500px) and (max-width:800px){
+      .dd{
+        display: grid;
+        gap: 10px;
+        width: 100%;
+        height: 400px;
+        grid-template-areas: "item1 item1 item1"
+        "item4 item3 item2"
+        "item4 item5 item2";
+      }
+    }
+    p{
+      column-count: 3;
+      column-gap: 20px;
+      text-align: justify;
+      column-rule-color: red;
+      column-rule-style: groove;
+      column-rule-width: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div class="cl"></div>
+
+  <div class="dd">
+    <div id="one">1</div>
+    <div id="two">2</div>
+    <div id="three">3</div>
+    <div id="four">4</div>
+    <div id="five">5</div>
+  </div>
+
+  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae, soluta eveniet molestias facilis minima animi corrupti rem eos aperiam dolorem cumque alias tempore earum velit nulla quod maiores? Adipisci dolore quos optio enim nemo? Voluptas tempora magni recusandae, iusto amet, illo a eaque incidunt reprehenderit, cum ut voluptatum excepturi? Sunt soluta veritatis natus ullam animi asperiores, reiciendis enim id ab repellat nisi! Similique laboriosam facere, cum sequi aperiam officia iusto voluptate asperiores ex iure eum quia. Ex incidunt aperiam dignissimos! Incidunt, fuga. Molestiae consequuntur dolores nihil a velit fugit, amet, vitae illo doloribus vero magnam dicta ipsa aliquam provident sapiente quaerat! Officiis blanditiis error totam. Eum rerum architecto officiis laboriosam assumenda numquam veritatis vitae esse quis deleniti? Nulla ducimus, laboriosam ratione mollitia animi tenetur ipsam odit tempora non quos aperiam fuga consequuntur in. Saepe architecto ipsum qui dicta pariatur possimus, quod tempore tenetur quam expedita! Aperiam alias ullam sit, quod aspernatur est dolores voluptatum laborum dolor natus odio reprehenderit ab commodi voluptatem quia mollitia nisi rerum autem. Id repudiandae unde corporis velit quae repellat hic, a dolor sunt quo minus, ut obcaecati distinctio fugit labore quis est nulla ratione, incidunt voluptatibus? Magnam aperiam quam facere, nemo vel odit a earum minima nisi aliquid obcaecati. Exercitationem qui ullam quasi inventore libero commodi consequatur aspernatur officiis. Porro pariatur mollitia expedita, perspiciatis repellat laborum, ipsam nesciunt eaque voluptatem ea perferendis repudiandae ex ullam temporibus facilis a quam, nam laudantium harum provident! Ullam itaque autem incidunt eveniet molestiae cupiditate enim saepe temporibus sequi. Doloremque optio ipsam consequatur culpa aut quaerat possimus ab, perferendis odio voluptatum, ut, quam nisi itaque! Repellat eum possimus esse odio nam provident dolorum, dignissimos mollitia aperiam id, quas ipsam iure quod voluptates eaque eligendi architecto impedit doloremque tempora alias et saepe? Aperiam iusto cum accusantium ullam at consequatur assumenda. Deleniti.</p>
+</body>
+</html>
